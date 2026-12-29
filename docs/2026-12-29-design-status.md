@@ -6,6 +6,11 @@ CAD を描き始めた時点の記録。機体の構想を始めた 2026-12-23 �
 - 重さは仮の値
 - 寸法の元は、rabbits_lab の `config/wheeled_biped.yaml`。ここの値と違うときは、そちらが新しい
 
+この記録のあとに、同じ日に決め直したものがある。次の 2 つが新しい。
+
+- 寸法、車輪、ヒットパネル、メカスト、股のモータ、走る速さ（2、4〜9 節）: [rabbits_lab の設計の記録](https://github.com/rabbits-robotics/rabbits_lab/blob/main/docs/superpowers/specs/2026-12-29-delta-dimensions-and-motors-design.md)
+- IMU と CoreP4X の場所、CAN の分け方、制御の周期（14、16 節）: [IMU の場所と、制御の周期](2026-12-29-imu-and-control-cycle.md)
+
 ## 目次
 
 1. [目的と前提](#1-目的と前提)
